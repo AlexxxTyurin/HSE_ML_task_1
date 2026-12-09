@@ -31,6 +31,8 @@
 
 ## Приложение на Streamlit
 
+[Оценить стоимость автомобиля в Streamlit](https://alexxxtyurin-car-price.streamlit.app/)
+
 Чтобы запустить приложение локально, из корня проекта выполните:
 
 ```bash
