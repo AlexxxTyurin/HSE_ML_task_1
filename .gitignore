@@ -1,0 +1,14 @@
+# Python и Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Настройки IDE и файлы macOS
+.idea/
+.explyt/
+.DS_Store
+
+# Локальные секреты
+.env
+.streamlit/secrets.toml

@@ -1,0 +1,19 @@
+[project]
+name = "hse-ml-task-1"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy<2.4",
+    "pandas-stubs~=2.3.3",
+    "scikit-learn>=1.9.1",
+    "setuptools<81",
+    "streamlit>=1.68.0",
+    "ydata-profiling",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "ipywidgets>=8.1.9",
+    "pip",
+]
